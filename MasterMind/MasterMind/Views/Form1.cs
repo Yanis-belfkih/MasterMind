@@ -54,11 +54,11 @@ namespace MasterMind
 
             Button btnHoF = new Button {
                 Text = "🏆 Classement",
-                Location = new Point(12, 540),
-                Size = new Size(110, 30),
+                Location = new Point(380, 356),
+                Size = new Size(120, 35),
                 FlatStyle = FlatStyle.Flat,
                 BackColor = Color.LightYellow,
-                Font = new Font("Segoe UI", 9, FontStyle.Bold),
+                Font = new Font("Segoe UI", 10, FontStyle.Bold),
                 Anchor = AnchorStyles.Bottom | AnchorStyles.Left
             };
             btnHoF.Click += (s, ev) => new FormHallOfFame().ShowDialog();
