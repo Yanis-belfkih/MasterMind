@@ -1,0 +1,40 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\gillian\\Desktop\\Codes\\2 - MasterMind\\Etape3\\MasterMind\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4E2958C1-1A1B-424C-903F-2600E682CB35}|MasterMind\\MasterMind.csproj|c:\\users\\gillian\\desktop\\codes\\2 - mastermind\\etape3\\mastermind\\mastermind\\mastermind.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{4E2958C1-1A1B-424C-903F-2600E682CB35}|MasterMind\\MasterMind.csproj|solutionrelative:mastermind\\mastermind.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MasterMind",
+              "DocumentMoniker": "C:\\Users\\gillian\\Desktop\\Codes\\2 - MasterMind\\Etape3\\MasterMind\\MasterMind\\MasterMind.csproj",
+              "RelativeDocumentMoniker": "MasterMind\\MasterMind.csproj",
+              "ToolTip": "C:\\Users\\gillian\\Desktop\\Codes\\2 - MasterMind\\Etape3\\MasterMind\\MasterMind\\MasterMind.csproj",
+              "RelativeToolTip": "MasterMind\\MasterMind.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-03-09T21:44:01.953Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
