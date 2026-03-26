@@ -17,3 +17,23 @@ C:\Users\cinam\Desktop\Cour informatique\Visual Studio\Q2\Labo 6\MasterMind\Mast
 C:\Users\cinam\Desktop\Cour informatique\Visual Studio\Q2\Labo 6\MasterMind\MasterMind\obj\Debug\net9.0-windows10.0.26100.0\MasterMind.pdb
 C:\Users\cinam\Desktop\Cour informatique\Visual Studio\Q2\Labo 6\MasterMind\MasterMind\obj\Debug\net9.0-windows10.0.26100.0\MasterMind.genruntimeconfig.cache
 C:\Users\cinam\Desktop\Cour informatique\Visual Studio\Q2\Labo 6\MasterMind\MasterMind\obj\Debug\net9.0-windows10.0.26100.0\ref\MasterMind.dll
+C:\Users\yanis\Downloads\MasterMind\MasterMind\MasterMind\bin\Debug\net9.0-windows10.0.26100.0\MasterMind.exe
+C:\Users\yanis\Downloads\MasterMind\MasterMind\MasterMind\bin\Debug\net9.0-windows10.0.26100.0\MasterMind.deps.json
+C:\Users\yanis\Downloads\MasterMind\MasterMind\MasterMind\bin\Debug\net9.0-windows10.0.26100.0\MasterMind.runtimeconfig.json
+C:\Users\yanis\Downloads\MasterMind\MasterMind\MasterMind\bin\Debug\net9.0-windows10.0.26100.0\MasterMind.dll
+C:\Users\yanis\Downloads\MasterMind\MasterMind\MasterMind\bin\Debug\net9.0-windows10.0.26100.0\MasterMind.pdb
+C:\Users\yanis\Downloads\MasterMind\MasterMind\MasterMind\bin\Debug\net9.0-windows10.0.26100.0\Microsoft.Windows.SDK.NET.dll
+C:\Users\yanis\Downloads\MasterMind\MasterMind\MasterMind\bin\Debug\net9.0-windows10.0.26100.0\WinRT.Runtime.dll
+C:\Users\yanis\Downloads\MasterMind\MasterMind\MasterMind\obj\Debug\net9.0-windows10.0.26100.0\MasterMind.Form1.resources
+C:\Users\yanis\Downloads\MasterMind\MasterMind\MasterMind\obj\Debug\net9.0-windows10.0.26100.0\MasterMind.csproj.GenerateResource.cache
+C:\Users\yanis\Downloads\MasterMind\MasterMind\MasterMind\obj\Debug\net9.0-windows10.0.26100.0\MasterMind.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\yanis\Downloads\MasterMind\MasterMind\MasterMind\obj\Debug\net9.0-windows10.0.26100.0\MasterMind.AssemblyInfoInputs.cache
+C:\Users\yanis\Downloads\MasterMind\MasterMind\MasterMind\obj\Debug\net9.0-windows10.0.26100.0\MasterMind.AssemblyInfo.cs
+C:\Users\yanis\Downloads\MasterMind\MasterMind\MasterMind\obj\Debug\net9.0-windows10.0.26100.0\MasterMind.csproj.CoreCompileInputs.cache
+C:\Users\yanis\Downloads\MasterMind\MasterMind\MasterMind\obj\Debug\net9.0-windows10.0.26100.0\MasterMind.sourcelink.json
+C:\Users\yanis\Downloads\MasterMind\MasterMind\MasterMind\obj\Debug\net9.0-windows10.0.26100.0\MasterMind.csproj.Up2Date
+C:\Users\yanis\Downloads\MasterMind\MasterMind\MasterMind\obj\Debug\net9.0-windows10.0.26100.0\MasterMind.dll
+C:\Users\yanis\Downloads\MasterMind\MasterMind\MasterMind\obj\Debug\net9.0-windows10.0.26100.0\refint\MasterMind.dll
+C:\Users\yanis\Downloads\MasterMind\MasterMind\MasterMind\obj\Debug\net9.0-windows10.0.26100.0\MasterMind.pdb
+C:\Users\yanis\Downloads\MasterMind\MasterMind\MasterMind\obj\Debug\net9.0-windows10.0.26100.0\MasterMind.genruntimeconfig.cache
+C:\Users\yanis\Downloads\MasterMind\MasterMind\MasterMind\obj\Debug\net9.0-windows10.0.26100.0\ref\MasterMind.dll

@@ -17,7 +17,13 @@ namespace MasterMind
             Application.SetHighDpiMode(HighDpiMode.SystemAware);
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new Form1());
+            
+            var configForm = new FormConfig();
+            if (configForm.ShowDialog() == DialogResult.OK)
+            {
+                var controller = new GameController(configForm.PlayerName);
+                Application.Run(new Form1(controller));
+            }
         }
     }
 }

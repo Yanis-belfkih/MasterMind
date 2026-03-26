@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Text;
 
@@ -20,7 +20,7 @@ namespace MasterMind
         {
             this.NbColors = nbColors;
             this.NbColorsInSolution = nbColorsInSolution;
-            this.NbTries = 15;
+            this.NbTries = 8;
             this.History = new ColorsSlot[this.NbTries];
         }
 
@@ -69,6 +69,20 @@ namespace MasterMind
         public ColorsSlot[] GetHistory()
         {
             return (ColorsSlot[]) this.History.Clone();
+        }
+
+        public bool ConsumeJokerAttempt()
+        {
+            if (this.NbTries > 0 && !this.IsFinished)
+            {
+                this.NbTries--;
+                if (this.NbTries == 0)
+                {
+                    this.IsFinished = true;
+                }
+                return true;
+            }
+            return false;
         }
     }
 }

@@ -1,9 +1,13 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\cinam\\Desktop\\Cour informatique\\Visual Studio\\Q2\\Labo 6\\MasterMind\\",
+  "WorkspaceRootPath": "C:\\Users\\yanis\\Downloads\\MasterMind\\MasterMind\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{4E2958C1-1A1B-424C-903F-2600E682CB35}|MasterMind\\MasterMind.csproj|c:\\users\\cinam\\desktop\\cour informatique\\visual studio\\q2\\labo 6\\mastermind\\mastermind\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{4E2958C1-1A1B-424C-903F-2600E682CB35}|MasterMind\\MasterMind.csproj|c:\\users\\yanis\\downloads\\mastermind\\mastermind\\mastermind\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E2958C1-1A1B-424C-903F-2600E682CB35}|MasterMind\\MasterMind.csproj|solutionrelative:mastermind\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E2958C1-1A1B-424C-903F-2600E682CB35}|MasterMind\\MasterMind.csproj|c:\\users\\yanis\\downloads\\mastermind\\mastermind\\mastermind\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{4E2958C1-1A1B-424C-903F-2600E682CB35}|MasterMind\\MasterMind.csproj|solutionrelative:mastermind\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
   ],
@@ -14,19 +18,48 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 4,
           "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Form1.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\cinam\\Desktop\\Cour informatique\\Visual Studio\\Q2\\Labo 6\\MasterMind\\MasterMind\\Form1.cs",
+              "Title": "Game.cs",
+              "DocumentMoniker": "C:\\Users\\yanis\\Downloads\\MasterMind\\MasterMind\\MasterMind\\Game.cs",
+              "RelativeDocumentMoniker": "MasterMind\\Game.cs",
+              "ToolTip": "C:\\Users\\yanis\\Downloads\\MasterMind\\MasterMind\\MasterMind\\Game.cs",
+              "RelativeToolTip": "MasterMind\\Game.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T16:27:17.132Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Conception]",
+              "DocumentMoniker": "C:\\Users\\yanis\\Downloads\\MasterMind\\MasterMind\\MasterMind\\Form1.cs",
               "RelativeDocumentMoniker": "MasterMind\\Form1.cs",
-              "ToolTip": "C:\\Users\\cinam\\Desktop\\Cour informatique\\Visual Studio\\Q2\\Labo 6\\MasterMind\\MasterMind\\Form1.cs [Design]",
-              "RelativeToolTip": "MasterMind\\Form1.cs [Design]",
+              "ToolTip": "C:\\Users\\yanis\\Downloads\\MasterMind\\MasterMind\\MasterMind\\Form1.cs [Conception]",
+              "RelativeToolTip": "MasterMind\\Form1.cs [Conception]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-20T09:13:48.104Z",
-              "EditorCaption": " [Design]"
+              "EditorCaption": " [Conception]"
             }
           ]
         }

@@ -1,10 +1,10 @@
 {
   "version": 2,
-  "dgSpecHash": "cJziKjr8XHE=",
+  "dgSpecHash": "XrVWpWB+pug=",
   "success": true,
-  "projectFilePath": "C:\\Users\\cinam\\Desktop\\Cour informatique\\Visual Studio\\Q2\\Labo 6\\MasterMind\\MasterMind\\MasterMind.csproj",
+  "projectFilePath": "C:\\Users\\yanis\\Downloads\\MasterMind\\MasterMind\\MasterMind\\MasterMind.csproj",
   "expectedPackageFiles": [
-    "C:\\Users\\cinam\\.nuget\\packages\\microsoft.windows.sdk.net.ref\\10.0.26100.57\\microsoft.windows.sdk.net.ref.10.0.26100.57.nupkg.sha512"
+    "C:\\Users\\yanis\\.nuget\\packages\\microsoft.windows.sdk.net.ref\\10.0.26100.57\\microsoft.windows.sdk.net.ref.10.0.26100.57.nupkg.sha512"
   ],
   "logs": []
 }
