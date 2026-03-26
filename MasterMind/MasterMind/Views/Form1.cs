@@ -51,18 +51,6 @@ namespace MasterMind
                 paletteButtons[i].Click += Palette_Click;
             }
             lblEssaisRestants.Text = "Essais restants : " + _controller.NbTries;
-
-            Button btnHoF = new Button {
-                Text = "🏆 Classement",
-                Location = new Point(380, 356),
-                Size = new Size(120, 35),
-                FlatStyle = FlatStyle.Flat,
-                BackColor = Color.LightYellow,
-                Font = new Font("Segoe UI", 10, FontStyle.Bold),
-                Anchor = AnchorStyles.Bottom | AnchorStyles.Left
-            };
-            btnHoF.Click += (s, ev) => new FormHallOfFame().ShowDialog();
-            this.Controls.Add(btnHoF);
         }
 
         private void gameTimer_Tick(object sender, EventArgs e)
@@ -101,6 +89,11 @@ namespace MasterMind
 
             currentColors[selectedSlot] = colorIndex;
             slotButtons[selectedSlot].BackColor = colorPalette[colorIndex];
+        }
+
+        private void btnHoF_Click(object sender, EventArgs e)
+        {
+            new FormHallOfFame().ShowDialog();
         }
 
         private void UpdateTryDisplay()

@@ -17,6 +17,7 @@ namespace MasterMind
         {
             this.components = new System.ComponentModel.Container();
             this.btnPlay = new System.Windows.Forms.Button();
+            this.btnHoF = new System.Windows.Forms.Button();
             this.gameTimer = new System.Windows.Forms.Timer(this.components);
             this.lblChrono = new System.Windows.Forms.Label();
             this.lblEssaisRestants = new System.Windows.Forms.Label();
@@ -54,6 +55,20 @@ namespace MasterMind
             this.btnPlay.Text = "Jouer";
             this.btnPlay.UseVisualStyleBackColor = false;
             this.btnPlay.Click += new System.EventHandler(this.btnPlay_Click);
+            // 
+            // btnHoF
+            // 
+            this.btnHoF.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
+            this.btnHoF.BackColor = System.Drawing.Color.LightYellow;
+            this.btnHoF.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnHoF.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point);
+            this.btnHoF.Location = new System.Drawing.Point(380, 356);
+            this.btnHoF.Name = "btnHoF";
+            this.btnHoF.Size = new System.Drawing.Size(120, 35);
+            this.btnHoF.TabIndex = 20;
+            this.btnHoF.Text = "🏆 Classement";
+            this.btnHoF.UseVisualStyleBackColor = false;
+            this.btnHoF.Click += new System.EventHandler(this.btnHoF_Click);
             // 
             // gameTimer
             // 
@@ -249,6 +264,7 @@ namespace MasterMind
             this.Controls.Add(this.lblEssaisRestants);
             this.Controls.Add(this.lblChrono);
             this.Controls.Add(this.btnPlay);
+            this.Controls.Add(this.btnHoF);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.Sizable;
             this.MinimumSize = new System.Drawing.Size(556, 629);
             this.MaximizeBox = true;
@@ -263,6 +279,7 @@ namespace MasterMind
         }
 
         private System.Windows.Forms.Button btnPlay;
+        private System.Windows.Forms.Button btnHoF;
         private System.Windows.Forms.Timer gameTimer;
         private System.Windows.Forms.Label lblChrono;
         private System.Windows.Forms.Label lblEssaisRestants;
